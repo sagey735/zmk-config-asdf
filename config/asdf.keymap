@@ -30,6 +30,7 @@
                 , <&macro_wait_time 1500>
                 , <&macro_tap &kp U>
                 , <&macro_wait_time 1500>
+                , <&macro_release &kp LGUI>
                 , <&macro_tap &kp S>;
                 
         
